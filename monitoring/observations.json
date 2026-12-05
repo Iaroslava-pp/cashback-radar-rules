@@ -2,7 +2,7 @@
   "alfa-mcc": {
     "sha256": "063e824af0c80064d1ff3b62f05f80b0ee6efc5eb74c519efcd48057278908a2",
     "textSha256": "5acaebb1d155345578ae8e08692378f379d0dd1b2a53c7f5cd4c52f3a1e11b2f",
-    "checkedAt": "2026-12-04T01:14:28.811222+00:00",
+    "checkedAt": "2026-12-05T08:03:57.407618+00:00",
     "history": [
       {
         "sha256": "063e824af0c80064d1ff3b62f05f80b0ee6efc5eb74c519efcd48057278908a2",
@@ -11,9 +11,9 @@
     ]
   },
   "yandex-loyalty": {
-    "sha256": "7b19f7f70e5e5eda2a3d26705a8951954e8d51288bbffd29a9ed35dfbcd1ba34",
-    "textSha256": "e0a6674112b55a756bc5fc05369de2826c4fc80c4c025ea2723f8ae5dc00d006",
-    "checkedAt": "2026-12-04T01:14:28.811222+00:00",
+    "sha256": "eb48151b93cd758e68ab9eff9f96772dc59391ffd70a7813a3802c4917e733c9",
+    "textSha256": "db10cbd2951dfa9e2dadfd1943969b3eef4c1e36c603f278b9ee5372da456bc7",
+    "checkedAt": "2026-12-05T08:03:57.407618+00:00",
     "history": [
       {
         "sha256": "3e38a8ed2e3a7dde3376380034534bc6e187d412853ea1b2071840b1cf2bd6e8",
@@ -206,13 +206,17 @@
       {
         "sha256": "7b19f7f70e5e5eda2a3d26705a8951954e8d51288bbffd29a9ed35dfbcd1ba34",
         "observedAt": "2026-12-04T01:14:28.811222+00:00"
+      },
+      {
+        "sha256": "eb48151b93cd758e68ab9eff9f96772dc59391ffd70a7813a3802c4917e733c9",
+        "observedAt": "2026-12-05T08:03:57.407618+00:00"
       }
     ]
   },
   "tbank-mcc": {
     "sha256": "31d2dfb6ce8a2a21c887eda059cded45e93adf25ae4b82df739841314ab51e11",
     "textSha256": "8bdf8193974e587a0c2d6b7fcb71e18dc5e59c337f9f84ad64e44d36a43fd9f9",
-    "checkedAt": "2026-12-04T01:14:28.811222+00:00",
+    "checkedAt": "2026-12-05T08:03:57.407618+00:00",
     "history": [
       {
         "sha256": "a99fe21988ec1a2a02b6d414874a2ee0152df13eba128991f5d9e78bf3cc8c5a",
@@ -231,7 +235,7 @@
   "sber-loyalty": {
     "sha256": "b7e299b7495b492046b1cfc1ed35adcb76e107afa03b2d0e7a7c2bfd1456e0a1",
     "textSha256": "dd47891572117c99f3fb33f69297d0844ed201af25d6ce50683cd1d16d4fa78c",
-    "checkedAt": "2026-12-04T01:14:28.811222+00:00",
+    "checkedAt": "2026-12-05T08:03:57.407618+00:00",
     "history": [
       {
         "sha256": "117275ef075e5cb45823271276d631e83d2df87773b91647fda5fbdfe7d1a968",
@@ -246,7 +250,7 @@
   "ozon-documents": {
     "sha256": "a67524d32bec7be00853a0ba02903edf3ab0d4e89ecc30ea0f1c5ea78783ac45",
     "textSha256": "ab3c89200ed3b5571495a79573c079edd4b4a152e468a888d35548a7d0590d0a",
-    "checkedAt": "2026-12-04T01:14:28.811222+00:00",
+    "checkedAt": "2026-12-05T08:03:57.407618+00:00",
     "history": [
       {
         "sha256": "a67524d32bec7be00853a0ba02903edf3ab0d4e89ecc30ea0f1c5ea78783ac45",
